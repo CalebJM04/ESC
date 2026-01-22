@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCF8315DVPWPR
+D Motor / Motion / Ignition Controllers & Drivers 40V max, 4A peak, sensorless FOC, optional UL recognition, 3-phase BLDC motor driver
+K
+F https://www.ti.com/product/MCF8315D/part-details/MCF8315DVPWPR
+$ENDCMP
+#
+#End Doc Library

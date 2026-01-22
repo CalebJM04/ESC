@@ -1,0 +1,16 @@
+.MCF8315DVPWPR :1 ;Motor / Motion / Ignition Controllers & Drivers 40V max, 4A peak, sensorless FOC, optional UL recognition, 3-phase BLDC motor driver
+SOP65P640X120-25N
+*STM IC
+*NGS
+*PLB 1="NFAULT" 2="DVDD" 3="DGND" 4="FB_BK" 5="GND_BK" 6="SW_BK" 7="CPL" 8="CPH" 9="CP" 10="VM" 11="PGND" 12="OUTA" 13="OUTB" 14="OUTC" 15="DRVOFF" 16="AGND" 17="AVDD" 18="SPEED/WAKE" 19="FG" 20="SDA" 21="SCL" 22="EXT_WD" 23="EXT_CLK" 24="BRAKE" 25="EP"
+*MXP 25
+*DFN MCF8315DVPWPR
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (MCF8315DVPWPR)
+~!Link Datasheet (https://www.ti.com/product/MCF8315D/part-details/MCF8315DVPWPR)
+~!Height (1.2mm)
+~!3D_Model (MCF8315DVPWPR)
+MCF8315DVPWPR
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 25.1!U 24.1!U 23.1!U 22.1!U 21.1!U 20.1!U 19.1!U 18.1!U 17.1!U 16.1!U 15.1!U 14.1!U 13.1!U 

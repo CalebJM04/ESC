@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "MCF8315DVPWPR"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2025-07-15-13:29:29)
+    (mountForm default
+        (footprintRef "SOP65P640X120-25N")
+        (spec "System")
+    )
+)

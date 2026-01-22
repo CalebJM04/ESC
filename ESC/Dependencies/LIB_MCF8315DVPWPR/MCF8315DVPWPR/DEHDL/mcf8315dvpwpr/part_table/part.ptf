@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'MCF8315DVPWPR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "MCF8315DVPWPR" (!) = "", "SOP65P640X120-25N", "Small Outline Packages", "", "", "Motor / Motion / Ignition Controllers & Drivers 40V max, 4A peak, sensorless FOC, optional UL recognition, 3-phase BLDC motor driver", "https://www.ti.com/product/MCF8315D/part-details/MCF8315DVPWPR", "1.2 mm"
+END_PART
+
+END.

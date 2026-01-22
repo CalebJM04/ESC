@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=MCF8315DVPWPR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=25
+Version=1.1
+Released=2025-07-15 13:29:29
+Downloaded=2026-01-22 15:35:42
+3D=Y
