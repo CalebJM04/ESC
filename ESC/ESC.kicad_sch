@@ -4147,6 +4147,16 @@
 		)
 		(uuid "27e8058b-5016-46a9-b3e7-a07fb0ddc9f8")
 	)
+	(label "FG4"
+		(at 332.74 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4179dd3f-6bbe-4d6a-b093-71cd08f5aca1")
+	)
 	(label "FG1"
 		(at 228.6 193.04 0)
 		(effects
@@ -4187,6 +4197,16 @@
 		)
 		(uuid "7e703aaa-0654-4ef8-935a-562905acffa9")
 	)
+	(label "FG2"
+		(at 330.2 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f42012c-ae06-4116-9810-93aedd3951dc")
+	)
 	(label "Motor_D_PWM"
 		(at 364.49 147.32 0)
 		(effects
@@ -4206,6 +4226,16 @@
 			(justify left bottom)
 		)
 		(uuid "9a2b19ed-9a17-40b9-990e-6ea6ab730eeb")
+	)
+	(label "FG3"
+		(at 144.78 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9faf6db6-8865-4841-9652-c1cc645c98a6")
 	)
 	(label "FG4"
 		(at 228.6 200.66 0)
@@ -4256,6 +4286,16 @@
 			(justify left bottom)
 		)
 		(uuid "eee376de-9d1c-448c-b0bb-f6146878ae55")
+	)
+	(label "FG1"
+		(at 143.51 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd4519b8-15ee-4290-89c3-639782bce674")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4693,7 +4733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP65P640X120-25N"
+		(property "Footprint" "motor driver:SOP65P640X120-25N"
 			(at 322.58 227 0)
 			(effects
 				(font
@@ -7251,7 +7291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP65P640X120-25N"
+		(property "Footprint" "motor driver:SOP65P640X120-25N"
 			(at 323.85 133.02 0)
 			(effects
 				(font
@@ -9207,7 +9247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP65P640X120-25N"
+		(property "Footprint" "motor driver:SOP65P640X120-25N"
 			(at 133.35 230.81 0)
 			(effects
 				(font
@@ -12569,7 +12609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP65P640X120-25N"
+		(property "Footprint" "motor driver:SOP65P640X120-25N"
 			(at 133.35 130.48 0)
 			(effects
 				(font

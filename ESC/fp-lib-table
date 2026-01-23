@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "motor driver")(type "KiCad")(uri "${KIPRJMOD}/Dependencies/LIB_MCF8315DVPWPR/MCF8315DVPWPR/KiCad")(options "")(descr ""))
+)
